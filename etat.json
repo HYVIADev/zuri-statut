@@ -1,6 +1,6 @@
 {
  "produit": "Zuri",
- "genere_le": "2026-11-30T11:52:40+01:00",
+ "genere_le": "2026-11-30T12:02:43+01:00",
  "etat_global": "panne_partielle",
  "resume": "3 services perturbés : Compréhension de la demande, SMS de confirmation, Envoi au patient. Opérateur téléphonique est également perturbé, hors de notre contrôle.",
  "libelles": {
@@ -74,10 +74,10 @@
    "cle": "sms",
    "groupe": "secretaire",
    "nom": "SMS de confirmation",
-   "etat": "degrade",
-   "detail": "2 échec(s) sur 6 · 2 annoncé(s) au patient sans être parti(s)",
+   "etat": "panne_partielle",
+   "detail": "2 échec(s) sur 5 · 2 annoncé(s) au patient sans être parti(s)",
    "aide": "Le message envoyé au patient après l'appel.",
-   "depuis": "2026-11-30T11:14:32+01:00"
+   "depuis": "2026-11-30T11:59:43+01:00"
   },
   {
    "cle": "transfert",
@@ -682,7 +682,7 @@
    "2026-11-27": "panne_majeure",
    "2026-11-28": "operationnel",
    "2026-11-29": "operationnel",
-   "2026-11-30": "degrade"
+   "2026-11-30": "panne_partielle"
   },
   "transfert": {
    "2026-09-09": "operationnel",
