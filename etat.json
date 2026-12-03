@@ -1,8 +1,8 @@
 {
  "produit": "Zuri",
- "genere_le": "2026-12-03T10:34:51+01:00",
+ "genere_le": "2026-12-03T10:44:52+01:00",
  "etat_global": "panne_partielle",
- "resume": "3 services perturbés : Compréhension de la demande, SMS de confirmation, Envoi au patient. Opérateur téléphonique est également perturbé, hors de notre contrôle.",
+ "resume": "3 services perturbés : Compréhension de la demande, SMS de confirmation, Envoi au patient.",
  "libelles": {
   "operationnel": "Opérationnel",
   "maintenance": "Maintenance",
@@ -129,7 +129,7 @@
    "groupe": "assistante",
    "nom": "Envoi au patient",
    "etat": "panne_partielle",
-   "detail": "envois : 26 échec(s) sur 29",
+   "detail": "envois : 28 échec(s) sur 31",
    "aide": "Le document part par SMS ou par courriel.",
    "depuis": "2026-12-03T08:08:26+01:00"
   },
@@ -166,8 +166,8 @@
    "cle": "operateur",
    "groupe": "tiers",
    "nom": "Opérateur téléphonique",
-   "etat": "degrade",
-   "detail": "Une partie de leurs services est ralentie",
+   "etat": "maintenance",
+   "detail": "Maintenance en cours chez eux",
    "source": "status.twilio.com",
    "aide": "Le réseau qui achemine les appels et les SMS. Hors de notre contrôle."
   }
