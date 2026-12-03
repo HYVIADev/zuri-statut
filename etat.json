@@ -1,8 +1,8 @@
 {
  "produit": "Zuri",
- "genere_le": "2026-12-03T05:05:06+01:00",
+ "genere_le": "2026-12-03T08:04:27+01:00",
  "etat_global": "degrade",
- "resume": "Compréhension de la demande : ralenti.",
+ "resume": "2 services perturbés : Compréhension de la demande, Envoi au patient.",
  "libelles": {
   "operationnel": "Opérationnel",
   "maintenance": "Maintenance",
@@ -128,10 +128,10 @@
    "cle": "a_envoi",
    "groupe": "assistante",
    "nom": "Envoi au patient",
-   "etat": "operationnel",
-   "detail": "",
+   "etat": "degrade",
+   "detail": "envois : 1 échec(s) sur 4",
    "aide": "Le document part par SMS ou par courriel.",
-   "depuis": "2026-12-02T23:00:37+01:00"
+   "depuis": "2026-12-03T08:03:27+01:00"
   },
   {
    "cle": "a_signature",
@@ -1228,7 +1228,7 @@
    "2026-11-30": "panne_majeure",
    "2026-12-01": "panne_majeure",
    "2026-12-02": "panne_majeure",
-   "2026-12-03": "operationnel"
+   "2026-12-03": "degrade"
   },
   "a_signature": {
    "2026-09-09": "operationnel",
