@@ -1,6 +1,6 @@
 {
  "produit": "Zuri",
- "genere_le": "2026-12-03T21:10:17+01:00",
+ "genere_le": "2026-12-03T21:15:09+01:00",
  "etat_global": "panne_majeure",
  "resume": "2 services perturbés : Compréhension de la demande, Envoi au patient. Opérateur téléphonique est également perturbé, hors de notre contrôle.",
  "libelles": {
@@ -129,7 +129,7 @@
    "groupe": "assistante",
    "nom": "Envoi au patient",
    "etat": "panne_majeure",
-   "detail": "envois : 19 échec(s) sur 19, aucun passé",
+   "detail": "envois : 18 échec(s) sur 18, aucun passé",
    "aide": "Le document part par SMS ou par courriel.",
    "depuis": "2026-12-03T14:59:34+01:00"
   },
@@ -157,8 +157,8 @@
    "cle": "doctolib",
    "groupe": "tiers",
    "nom": "Doctolib",
-   "etat": "inconnu",
-   "detail": "état Doctolib non consultable",
+   "etat": "operationnel",
+   "detail": "Tous leurs services fonctionnent",
    "source": "status.doctolib.com",
    "aide": "L'agenda dans lequel Zuri écrit. Hors de notre contrôle : nous le recopions."
   },
