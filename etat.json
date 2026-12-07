@@ -1,8 +1,8 @@
 {
  "produit": "Zuri",
- "genere_le": "2026-12-07T10:33:25+01:00",
+ "genere_le": "2026-12-07T10:53:31+01:00",
  "etat_global": "degrade",
- "resume": "2 services perturbés : Compréhension de la demande, Envoi au patient. Opérateur téléphonique est également perturbé, hors de notre contrôle.",
+ "resume": "3 services perturbés : Compréhension de la demande, Transfert vers le secrétariat, Envoi au patient. Opérateur téléphonique est également perturbé, hors de notre contrôle.",
  "libelles": {
   "operationnel": "Opérationnel",
   "maintenance": "Maintenance",
@@ -83,10 +83,10 @@
    "cle": "transfert",
    "groupe": "secretaire",
    "nom": "Transfert vers le secrétariat",
-   "etat": "operationnel",
-   "detail": "",
+   "etat": "degrade",
+   "detail": "1 transfert(s) non aboutis sur 15",
    "aide": "Le passage à une personne quand Zuri ne sait pas répondre.",
-   "depuis": "2026-09-09T19:28:16+02:00"
+   "depuis": "2026-12-07T10:50:31+01:00"
   },
   {
    "cle": "espace",
@@ -129,7 +129,7 @@
    "groupe": "assistante",
    "nom": "Envoi au patient",
    "etat": "degrade",
-   "detail": "103 envoi(s) retenus par un garde-fou",
+   "detail": "53 envoi(s) retenus par un garde-fou",
    "aide": "Le document part par SMS ou par courriel.",
    "depuis": "2026-12-06T01:04:17+01:00"
   },
@@ -816,7 +816,7 @@
    "2026-12-04": "operationnel",
    "2026-12-05": "operationnel",
    "2026-12-06": "operationnel",
-   "2026-12-07": "operationnel"
+   "2026-12-07": "degrade"
   },
   "espace": {
    "2026-09-09": "operationnel",
