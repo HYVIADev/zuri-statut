@@ -1,6 +1,6 @@
 {
  "produit": "Zuri",
- "genere_le": "2026-12-06T22:32:38+01:00",
+ "genere_le": "2026-12-07T04:32:34+01:00",
  "etat_global": "degrade",
  "resume": "2 services perturbés : Compréhension de la demande, Envoi au patient. Opérateur téléphonique est également perturbé, hors de notre contrôle.",
  "libelles": {
@@ -129,7 +129,7 @@
    "groupe": "assistante",
    "nom": "Envoi au patient",
    "etat": "degrade",
-   "detail": "35 envoi(s) retenus par un garde-fou",
+   "detail": "490 envoi(s) retenus par un garde-fou",
    "aide": "Le document part par SMS ou par courriel.",
    "depuis": "2026-12-06T01:04:17+01:00"
   },
@@ -263,7 +263,8 @@
    "2026-12-03": "operationnel",
    "2026-12-04": "operationnel",
    "2026-12-05": "operationnel",
-   "2026-12-06": "operationnel"
+   "2026-12-06": "operationnel",
+   "2026-12-07": "operationnel"
   },
   "comprehension": {
    "2026-09-09": "operationnel",
@@ -354,7 +355,8 @@
    "2026-12-03": "operationnel",
    "2026-12-04": "operationnel",
    "2026-12-05": "operationnel",
-   "2026-12-06": "operationnel"
+   "2026-12-06": "operationnel",
+   "2026-12-07": "operationnel"
   },
   "voix": {
    "2026-09-09": "operationnel",
@@ -445,7 +447,8 @@
    "2026-12-03": "operationnel",
    "2026-12-04": "degrade",
    "2026-12-05": "operationnel",
-   "2026-12-06": "operationnel"
+   "2026-12-06": "operationnel",
+   "2026-12-07": "operationnel"
   },
   "cerveau": {
    "2026-09-09": "operationnel",
@@ -536,7 +539,8 @@
    "2026-12-03": "degrade",
    "2026-12-04": "degrade",
    "2026-12-05": "degrade",
-   "2026-12-06": "degrade"
+   "2026-12-06": "degrade",
+   "2026-12-07": "degrade"
   },
   "rdv": {
    "2026-09-09": "operationnel",
@@ -627,7 +631,8 @@
    "2026-12-03": "operationnel",
    "2026-12-04": "operationnel",
    "2026-12-05": "operationnel",
-   "2026-12-06": "operationnel"
+   "2026-12-06": "operationnel",
+   "2026-12-07": "operationnel"
   },
   "sms": {
    "2026-09-09": "operationnel",
@@ -718,7 +723,8 @@
    "2026-12-03": "degrade",
    "2026-12-04": "operationnel",
    "2026-12-05": "operationnel",
-   "2026-12-06": "operationnel"
+   "2026-12-06": "operationnel",
+   "2026-12-07": "operationnel"
   },
   "transfert": {
    "2026-09-09": "operationnel",
@@ -809,7 +815,8 @@
    "2026-12-03": "operationnel",
    "2026-12-04": "operationnel",
    "2026-12-05": "operationnel",
-   "2026-12-06": "operationnel"
+   "2026-12-06": "operationnel",
+   "2026-12-07": "operationnel"
   },
   "espace": {
    "2026-09-09": "operationnel",
@@ -900,7 +907,8 @@
    "2026-12-03": "operationnel",
    "2026-12-04": "operationnel",
    "2026-12-05": "operationnel",
-   "2026-12-06": "operationnel"
+   "2026-12-06": "operationnel",
+   "2026-12-07": "operationnel"
   },
   "a_acces": {
    "2026-09-09": "operationnel",
@@ -991,7 +999,8 @@
    "2026-12-03": "operationnel",
    "2026-12-04": "operationnel",
    "2026-12-05": "operationnel",
-   "2026-12-06": "operationnel"
+   "2026-12-06": "operationnel",
+   "2026-12-07": "operationnel"
   },
   "a_parcours": {
    "2026-09-09": "operationnel",
@@ -1082,7 +1091,8 @@
    "2026-12-03": "operationnel",
    "2026-12-04": "operationnel",
    "2026-12-05": "operationnel",
-   "2026-12-06": "operationnel"
+   "2026-12-06": "operationnel",
+   "2026-12-07": "operationnel"
   },
   "a_documents": {
    "2026-09-09": "operationnel",
@@ -1173,7 +1183,8 @@
    "2026-12-03": "operationnel",
    "2026-12-04": "operationnel",
    "2026-12-05": "operationnel",
-   "2026-12-06": "operationnel"
+   "2026-12-06": "operationnel",
+   "2026-12-07": "operationnel"
   },
   "a_envoi": {
    "2026-09-09": "operationnel",
@@ -1264,7 +1275,8 @@
    "2026-12-03": "panne_majeure",
    "2026-12-04": "degrade",
    "2026-12-05": "degrade",
-   "2026-12-06": "degrade"
+   "2026-12-06": "degrade",
+   "2026-12-07": "degrade"
   },
   "a_signature": {
    "2026-09-09": "operationnel",
@@ -1355,7 +1367,8 @@
    "2026-12-03": "operationnel",
    "2026-12-04": "operationnel",
    "2026-12-05": "operationnel",
-   "2026-12-06": "operationnel"
+   "2026-12-06": "operationnel",
+   "2026-12-07": "operationnel"
   },
   "a_portail": {
    "2026-09-09": "operationnel",
@@ -1446,7 +1459,8 @@
    "2026-12-03": "operationnel",
    "2026-12-04": "operationnel",
    "2026-12-05": "operationnel",
-   "2026-12-06": "operationnel"
+   "2026-12-06": "operationnel",
+   "2026-12-07": "operationnel"
   }
  }
 }
