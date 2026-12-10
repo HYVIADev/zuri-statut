@@ -1,8 +1,8 @@
 {
  "produit": "Zuri",
- "genere_le": "2026-12-10T07:06:29+01:00",
+ "genere_le": "2026-12-10T08:11:36+01:00",
  "etat_global": "degrade",
- "resume": "Compréhension de la demande : ralenti. Opérateur téléphonique est également perturbé, hors de notre contrôle.",
+ "resume": "2 services perturbés : Compréhension de la demande, Envoi au patient. Opérateur téléphonique est également perturbé, hors de notre contrôle.",
  "libelles": {
   "operationnel": "Opérationnel",
   "maintenance": "Maintenance",
@@ -128,10 +128,10 @@
    "cle": "a_envoi",
    "groupe": "assistante",
    "nom": "Envoi au patient",
-   "etat": "operationnel",
-   "detail": "",
+   "etat": "degrade",
+   "detail": "2 envoi(s) retenus par un garde-fou",
    "aide": "Le document part par SMS ou par courriel.",
-   "depuis": "2026-12-09T22:59:36+01:00"
+   "depuis": "2026-12-10T08:07:36+01:00"
   },
   {
    "cle": "a_signature",
@@ -1288,7 +1288,7 @@
    "2026-12-07": "degrade",
    "2026-12-08": "degrade",
    "2026-12-09": "degrade",
-   "2026-12-10": "operationnel"
+   "2026-12-10": "degrade"
   },
   "a_signature": {
    "2026-09-11": "operationnel",
