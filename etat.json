@@ -1,8 +1,8 @@
 {
  "produit": "Zuri",
- "genere_le": "2026-12-12T22:14:12+01:00",
- "etat_global": "degrade",
- "resume": "Compréhension de la demande : ralenti.",
+ "genere_le": "2026-12-12T22:49:18+01:00",
+ "etat_global": "panne_majeure",
+ "resume": "2 services perturbés : Voix de Zuri, Compréhension de la demande.",
  "libelles": {
   "operationnel": "Opérationnel",
   "maintenance": "Maintenance",
@@ -47,10 +47,10 @@
    "cle": "voix",
    "groupe": "secretaire",
    "nom": "Voix de Zuri",
-   "etat": "operationnel",
-   "detail": "",
+   "etat": "panne_majeure",
+   "detail": "service arrêté · la voix ne répond pas (injoignable) · moteur de voix : injoignable",
    "aide": "La voix avec laquelle Zuri répond au téléphone.",
-   "depuis": "2026-12-04T11:01:49+01:00"
+   "depuis": "2026-12-12T22:48:18+01:00"
   },
   {
    "cle": "cerveau",
@@ -451,7 +451,7 @@
    "2026-12-09": "operationnel",
    "2026-12-10": "operationnel",
    "2026-12-11": "operationnel",
-   "2026-12-12": "operationnel"
+   "2026-12-12": "panne_majeure"
   },
   "cerveau": {
    "2026-09-13": "operationnel",
