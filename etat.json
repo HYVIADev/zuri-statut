@@ -1,8 +1,8 @@
 {
  "produit": "Zuri",
- "genere_le": "2026-12-13T18:30:40+01:00",
+ "genere_le": "2026-12-13T18:35:32+01:00",
  "etat_global": "panne_majeure",
- "resume": "3 services perturbés : Voix de Zuri, Compréhension de la demande, Envoi au patient.",
+ "resume": "3 services perturbés : Voix de Zuri, Compréhension de la demande, Envoi au patient. Opérateur téléphonique est également perturbé, hors de notre contrôle.",
  "libelles": {
   "operationnel": "Opérationnel",
   "maintenance": "Maintenance",
@@ -157,8 +157,8 @@
    "cle": "doctolib",
    "groupe": "tiers",
    "nom": "Doctolib",
-   "etat": "inconnu",
-   "detail": "état Doctolib non consultable",
+   "etat": "operationnel",
+   "detail": "Tous leurs services fonctionnent",
    "source": "status.doctolib.com",
    "aide": "L'agenda dans lequel Zuri écrit. Hors de notre contrôle : nous le recopions."
   },
@@ -166,8 +166,8 @@
    "cle": "operateur",
    "groupe": "tiers",
    "nom": "Opérateur téléphonique",
-   "etat": "operationnel",
-   "detail": "Tous leurs services fonctionnent",
+   "etat": "degrade",
+   "detail": "Une partie de leurs services est ralentie",
    "source": "status.twilio.com",
    "aide": "Le réseau qui achemine les appels et les SMS. Hors de notre contrôle."
   }
