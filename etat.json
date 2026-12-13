@@ -1,8 +1,8 @@
 {
  "produit": "Zuri",
- "genere_le": "2026-12-13T12:49:43+01:00",
+ "genere_le": "2026-12-13T16:50:13+01:00",
  "etat_global": "panne_majeure",
- "resume": "2 services perturbés : Voix de Zuri, Compréhension de la demande.",
+ "resume": "3 services perturbés : Voix de Zuri, Compréhension de la demande, Envoi au patient.",
  "libelles": {
   "operationnel": "Opérationnel",
   "maintenance": "Maintenance",
@@ -128,10 +128,10 @@
    "cle": "a_envoi",
    "groupe": "assistante",
    "nom": "Envoi au patient",
-   "etat": "operationnel",
-   "detail": "",
+   "etat": "degrade",
+   "detail": "1 envoi(s) retenus par un garde-fou",
    "aide": "Le document part par SMS ou par courriel.",
-   "depuis": "2026-12-13T10:55:36+01:00"
+   "depuis": "2026-12-13T16:49:13+01:00"
   },
   {
    "cle": "a_signature",
