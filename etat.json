@@ -1,8 +1,8 @@
 {
  "produit": "Zuri",
- "genere_le": "2026-12-14T07:15:36+01:00",
+ "genere_le": "2026-12-14T11:00:12+01:00",
  "etat_global": "panne_majeure",
- "resume": "3 services perturbés : Voix de Zuri, Compréhension de la demande, Envoi au patient. Opérateur téléphonique est également perturbé, hors de notre contrôle.",
+ "resume": "2 services perturbés : Voix de Zuri, Compréhension de la demande. Opérateur téléphonique est également perturbé, hors de notre contrôle.",
  "libelles": {
   "operationnel": "Opérationnel",
   "maintenance": "Maintenance",
@@ -48,7 +48,7 @@
    "groupe": "secretaire",
    "nom": "Voix de Zuri",
    "etat": "panne_majeure",
-   "detail": "service arrêté · la voix ne répond pas (injoignable) · moteur de voix : injoignable",
+   "detail": "service arrêté · la voix ne répond pas (injoignable) · moteur de voix : injoignable · 1 phrase(s) dites par la voix de secours en 60 min",
    "aide": "La voix avec laquelle Zuri répond au téléphone.",
    "depuis": "2026-12-12T22:48:18+01:00"
   },
@@ -128,10 +128,10 @@
    "cle": "a_envoi",
    "groupe": "assistante",
    "nom": "Envoi au patient",
-   "etat": "degrade",
-   "detail": "350 envoi(s) retenus par un garde-fou",
+   "etat": "operationnel",
+   "detail": "",
    "aide": "Le document part par SMS ou par courriel.",
-   "depuis": "2026-12-14T01:06:08+01:00"
+   "depuis": "2026-12-14T11:00:12+01:00"
   },
   {
    "cle": "a_signature",
