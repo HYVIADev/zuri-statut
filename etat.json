@@ -1,8 +1,8 @@
 {
  "produit": "Zuri",
- "genere_le": "2026-12-14T13:15:46+01:00",
+ "genere_le": "2026-12-14T14:20:59+01:00",
  "etat_global": "panne_majeure",
- "resume": "3 services perturbés : Voix de Zuri, Compréhension de la demande, SMS de confirmation. Opérateur téléphonique est également perturbé, hors de notre contrôle.",
+ "resume": "4 services perturbés : Voix de Zuri, Compréhension de la demande, SMS de confirmation. Opérateur téléphonique est également perturbé, hors de notre contrôle.",
  "libelles": {
   "operationnel": "Opérationnel",
   "maintenance": "Maintenance",
@@ -75,7 +75,7 @@
    "groupe": "secretaire",
    "nom": "SMS de confirmation",
    "etat": "degrade",
-   "detail": "1 échec(s) sur 10 · 1 annoncé(s) au patient sans être parti(s)",
+   "detail": "1 échec(s) sur 8 · 1 annoncé(s) au patient sans être parti(s)",
    "aide": "Le message envoyé au patient après l'appel.",
    "depuis": "2026-12-14T13:13:45+01:00"
   },
@@ -83,10 +83,10 @@
    "cle": "transfert",
    "groupe": "secretaire",
    "nom": "Transfert vers le secrétariat",
-   "etat": "operationnel",
-   "detail": "",
+   "etat": "degrade",
+   "detail": "1 transfert(s) non aboutis sur 7",
    "aide": "Le passage à une personne quand Zuri ne sait pas répondre.",
-   "depuis": "2026-12-07T13:03:49+01:00"
+   "depuis": "2026-12-14T14:19:58+01:00"
   },
   {
    "cle": "espace",
@@ -823,7 +823,7 @@
    "2026-12-11": "operationnel",
    "2026-12-12": "operationnel",
    "2026-12-13": "operationnel",
-   "2026-12-14": "operationnel"
+   "2026-12-14": "degrade"
   },
   "espace": {
    "2026-09-15": "operationnel",
