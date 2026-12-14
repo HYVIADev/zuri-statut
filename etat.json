@@ -1,8 +1,8 @@
 {
  "produit": "Zuri",
- "genere_le": "2026-12-14T14:20:59+01:00",
+ "genere_le": "2026-12-14T14:30:58+01:00",
  "etat_global": "panne_majeure",
- "resume": "4 services perturbés : Voix de Zuri, Compréhension de la demande, SMS de confirmation. Opérateur téléphonique est également perturbé, hors de notre contrôle.",
+ "resume": "3 services perturbés : Voix de Zuri, Compréhension de la demande, SMS de confirmation. Opérateur téléphonique est également perturbé, hors de notre contrôle.",
  "libelles": {
   "operationnel": "Opérationnel",
   "maintenance": "Maintenance",
@@ -83,10 +83,10 @@
    "cle": "transfert",
    "groupe": "secretaire",
    "nom": "Transfert vers le secrétariat",
-   "etat": "degrade",
-   "detail": "1 transfert(s) non aboutis sur 7",
+   "etat": "operationnel",
+   "detail": "",
    "aide": "Le passage à une personne quand Zuri ne sait pas répondre.",
-   "depuis": "2026-12-14T14:19:58+01:00"
+   "depuis": "2026-12-14T14:26:58+01:00"
   },
   {
    "cle": "espace",
