@@ -1,8 +1,8 @@
 {
  "produit": "Zuri",
- "genere_le": "2026-12-15T19:56:04+01:00",
+ "genere_le": "2026-12-15T21:41:45+01:00",
  "etat_global": "degrade",
- "resume": "Compréhension de la demande : ralenti. Opérateur téléphonique est également perturbé, hors de notre contrôle.",
+ "resume": "2 services perturbés : Compréhension de la demande, Rédaction des documents. Opérateur téléphonique est également perturbé, hors de notre contrôle.",
  "libelles": {
   "operationnel": "Opérationnel",
   "maintenance": "Maintenance",
@@ -119,10 +119,10 @@
    "cle": "a_documents",
    "groupe": "assistante",
    "nom": "Rédaction des documents",
-   "etat": "operationnel",
-   "detail": "",
+   "etat": "degrade",
+   "detail": "fournisseur du modèle lent (5.1 s)",
    "aide": "La préparation du devis, du consentement et de la notice.",
-   "depuis": "2026-09-09T19:28:16+02:00"
+   "depuis": "2026-12-15T21:41:45+01:00"
   },
   {
    "cle": "a_envoi",
@@ -1195,7 +1195,7 @@
    "2026-12-12": "operationnel",
    "2026-12-13": "operationnel",
    "2026-12-14": "operationnel",
-   "2026-12-15": "operationnel"
+   "2026-12-15": "degrade"
   },
   "a_envoi": {
    "2026-09-16": "operationnel",
