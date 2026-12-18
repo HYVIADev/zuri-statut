@@ -1,8 +1,8 @@
 {
  "produit": "Zuri",
- "genere_le": "2026-12-18T11:28:21+01:00",
+ "genere_le": "2026-12-18T15:28:47+01:00",
  "etat_global": "degrade",
- "resume": "Compréhension de la demande : ralenti. Opérateur téléphonique est également perturbé, hors de notre contrôle.",
+ "resume": "2 services perturbés : Compréhension de la demande, SMS de confirmation. Opérateur téléphonique est également perturbé, hors de notre contrôle.",
  "libelles": {
   "operationnel": "Opérationnel",
   "maintenance": "Maintenance",
@@ -74,10 +74,10 @@
    "cle": "sms",
    "groupe": "secretaire",
    "nom": "SMS de confirmation",
-   "etat": "operationnel",
-   "detail": "",
+   "etat": "degrade",
+   "detail": "1 échec(s) sur 4 · 1 annoncé(s) au patient sans être parti(s)",
    "aide": "Le message envoyé au patient après l'appel.",
-   "depuis": "2026-12-17T13:26:42+01:00"
+   "depuis": "2026-12-18T15:28:47+01:00"
   },
   {
    "cle": "transfert",
@@ -730,7 +730,7 @@
    "2026-12-15": "operationnel",
    "2026-12-16": "panne_partielle",
    "2026-12-17": "panne_partielle",
-   "2026-12-18": "operationnel"
+   "2026-12-18": "degrade"
   },
   "transfert": {
    "2026-09-19": "operationnel",
