@@ -1,8 +1,8 @@
 {
  "produit": "Zuri",
- "genere_le": "2026-12-27T23:03:47+01:00",
- "etat_global": "degrade",
- "resume": "Compréhension de la demande : ralenti. Opérateur téléphonique est également perturbé, hors de notre contrôle.",
+ "genere_le": "2026-12-28T00:44:53+01:00",
+ "etat_global": "panne_majeure",
+ "resume": "2 services perturbés : Compréhension de la demande, Prise de rendez-vous. Opérateur téléphonique est également perturbé, hors de notre contrôle.",
  "libelles": {
   "operationnel": "Opérationnel",
   "maintenance": "Maintenance",
@@ -65,10 +65,10 @@
    "cle": "rdv",
    "groupe": "secretaire",
    "nom": "Prise de rendez-vous",
-   "etat": "operationnel",
-   "detail": "",
+   "etat": "panne_majeure",
+   "detail": "réservations : 1 échec(s) sur 1, aucun passé",
    "aide": "L'écriture du rendez-vous dans l'agenda.",
-   "depuis": "2026-12-24T13:36:12+01:00"
+   "depuis": "2026-12-28T00:43:53+01:00"
   },
   {
    "cle": "sms",
@@ -175,7 +175,6 @@
  "incidents": [],
  "historique": {
   "appels": {
-   "2026-09-28": "operationnel",
    "2026-09-29": "operationnel",
    "2026-09-30": "operationnel",
    "2026-10-01": "operationnel",
@@ -265,10 +264,10 @@
    "2026-12-24": "operationnel",
    "2026-12-25": "operationnel",
    "2026-12-26": "operationnel",
-   "2026-12-27": "operationnel"
+   "2026-12-27": "operationnel",
+   "2026-12-28": "operationnel"
   },
   "comprehension": {
-   "2026-09-28": "operationnel",
    "2026-09-29": "operationnel",
    "2026-09-30": "operationnel",
    "2026-10-01": "operationnel",
@@ -358,10 +357,10 @@
    "2026-12-24": "operationnel",
    "2026-12-25": "operationnel",
    "2026-12-26": "operationnel",
-   "2026-12-27": "operationnel"
+   "2026-12-27": "operationnel",
+   "2026-12-28": "operationnel"
   },
   "voix": {
-   "2026-09-28": "degrade",
    "2026-09-29": "degrade",
    "2026-09-30": "degrade",
    "2026-10-01": "degrade",
@@ -451,10 +450,10 @@
    "2026-12-24": "operationnel",
    "2026-12-25": "operationnel",
    "2026-12-26": "operationnel",
-   "2026-12-27": "operationnel"
+   "2026-12-27": "operationnel",
+   "2026-12-28": "operationnel"
   },
   "cerveau": {
-   "2026-09-28": "operationnel",
    "2026-09-29": "degrade",
    "2026-09-30": "degrade",
    "2026-10-01": "operationnel",
@@ -544,10 +543,10 @@
    "2026-12-24": "degrade",
    "2026-12-25": "degrade",
    "2026-12-26": "degrade",
-   "2026-12-27": "degrade"
+   "2026-12-27": "degrade",
+   "2026-12-28": "degrade"
   },
   "rdv": {
-   "2026-09-28": "operationnel",
    "2026-09-29": "operationnel",
    "2026-09-30": "operationnel",
    "2026-10-01": "operationnel",
@@ -637,10 +636,10 @@
    "2026-12-24": "panne_majeure",
    "2026-12-25": "operationnel",
    "2026-12-26": "operationnel",
-   "2026-12-27": "operationnel"
+   "2026-12-27": "operationnel",
+   "2026-12-28": "panne_majeure"
   },
   "sms": {
-   "2026-09-28": "panne_majeure",
    "2026-09-29": "operationnel",
    "2026-09-30": "panne_partielle",
    "2026-10-01": "panne_partielle",
@@ -730,10 +729,10 @@
    "2026-12-24": "panne_majeure",
    "2026-12-25": "operationnel",
    "2026-12-26": "operationnel",
-   "2026-12-27": "operationnel"
+   "2026-12-27": "operationnel",
+   "2026-12-28": "operationnel"
   },
   "transfert": {
-   "2026-09-28": "operationnel",
    "2026-09-29": "operationnel",
    "2026-09-30": "operationnel",
    "2026-10-01": "operationnel",
@@ -823,10 +822,10 @@
    "2026-12-24": "operationnel",
    "2026-12-25": "operationnel",
    "2026-12-26": "operationnel",
-   "2026-12-27": "operationnel"
+   "2026-12-27": "operationnel",
+   "2026-12-28": "operationnel"
   },
   "espace": {
-   "2026-09-28": "operationnel",
    "2026-09-29": "operationnel",
    "2026-09-30": "operationnel",
    "2026-10-01": "operationnel",
@@ -916,10 +915,10 @@
    "2026-12-24": "operationnel",
    "2026-12-25": "operationnel",
    "2026-12-26": "operationnel",
-   "2026-12-27": "operationnel"
+   "2026-12-27": "operationnel",
+   "2026-12-28": "operationnel"
   },
   "a_acces": {
-   "2026-09-28": "operationnel",
    "2026-09-29": "operationnel",
    "2026-09-30": "operationnel",
    "2026-10-01": "operationnel",
@@ -1009,10 +1008,10 @@
    "2026-12-24": "operationnel",
    "2026-12-25": "operationnel",
    "2026-12-26": "operationnel",
-   "2026-12-27": "operationnel"
+   "2026-12-27": "operationnel",
+   "2026-12-28": "operationnel"
   },
   "a_parcours": {
-   "2026-09-28": "operationnel",
    "2026-09-29": "operationnel",
    "2026-09-30": "operationnel",
    "2026-10-01": "operationnel",
@@ -1102,10 +1101,10 @@
    "2026-12-24": "operationnel",
    "2026-12-25": "operationnel",
    "2026-12-26": "operationnel",
-   "2026-12-27": "operationnel"
+   "2026-12-27": "operationnel",
+   "2026-12-28": "operationnel"
   },
   "a_documents": {
-   "2026-09-28": "operationnel",
    "2026-09-29": "operationnel",
    "2026-09-30": "operationnel",
    "2026-10-01": "operationnel",
@@ -1195,10 +1194,10 @@
    "2026-12-24": "operationnel",
    "2026-12-25": "operationnel",
    "2026-12-26": "operationnel",
-   "2026-12-27": "operationnel"
+   "2026-12-27": "operationnel",
+   "2026-12-28": "operationnel"
   },
   "a_envoi": {
-   "2026-09-28": "operationnel",
    "2026-09-29": "operationnel",
    "2026-09-30": "operationnel",
    "2026-10-01": "operationnel",
@@ -1288,10 +1287,10 @@
    "2026-12-24": "degrade",
    "2026-12-25": "degrade",
    "2026-12-26": "degrade",
-   "2026-12-27": "degrade"
+   "2026-12-27": "degrade",
+   "2026-12-28": "operationnel"
   },
   "a_signature": {
-   "2026-09-28": "operationnel",
    "2026-09-29": "operationnel",
    "2026-09-30": "operationnel",
    "2026-10-01": "operationnel",
@@ -1381,10 +1380,10 @@
    "2026-12-24": "operationnel",
    "2026-12-25": "operationnel",
    "2026-12-26": "operationnel",
-   "2026-12-27": "operationnel"
+   "2026-12-27": "operationnel",
+   "2026-12-28": "operationnel"
   },
   "a_portail": {
-   "2026-09-28": "operationnel",
    "2026-09-29": "operationnel",
    "2026-09-30": "operationnel",
    "2026-10-01": "operationnel",
@@ -1474,7 +1473,8 @@
    "2026-12-24": "operationnel",
    "2026-12-25": "operationnel",
    "2026-12-26": "operationnel",
-   "2026-12-27": "operationnel"
+   "2026-12-27": "operationnel",
+   "2026-12-28": "operationnel"
   }
  }
 }
