@@ -1,8 +1,8 @@
 {
  "produit": "Zuri",
- "genere_le": "2026-12-30T11:38:05+01:00",
+ "genere_le": "2026-12-30T16:17:55+01:00",
  "etat_global": "degrade",
- "resume": "2 services perturbés : Compréhension de la demande, Envoi au patient. Opérateur téléphonique est également perturbé, hors de notre contrôle.",
+ "resume": "3 services perturbés : Compréhension de la demande, SMS de confirmation, Envoi au patient. Opérateur téléphonique est également perturbé, hors de notre contrôle.",
  "libelles": {
   "operationnel": "Opérationnel",
   "maintenance": "Maintenance",
@@ -74,10 +74,10 @@
    "cle": "sms",
    "groupe": "secretaire",
    "nom": "SMS de confirmation",
-   "etat": "operationnel",
-   "detail": "",
+   "etat": "degrade",
+   "detail": "1 échec(s) sur 4 · 1 annoncé(s) au patient sans être parti(s)",
    "aide": "Le message envoyé au patient après l'appel.",
-   "depuis": "2026-12-29T13:53:12+01:00"
+   "depuis": "2026-12-30T16:15:56+01:00"
   },
   {
    "cle": "transfert",
@@ -129,7 +129,7 @@
    "groupe": "assistante",
    "nom": "Envoi au patient",
    "etat": "degrade",
-   "detail": "5 envoi(s) retenus par un garde-fou",
+   "detail": "58 envoi(s) retenus par un garde-fou",
    "aide": "Le document part par SMS ou par courriel.",
    "depuis": "2026-12-30T08:07:32+01:00"
   },
@@ -730,7 +730,7 @@
    "2026-12-27": "operationnel",
    "2026-12-28": "panne_partielle",
    "2026-12-29": "panne_partielle",
-   "2026-12-30": "operationnel"
+   "2026-12-30": "degrade"
   },
   "transfert": {
    "2026-10-01": "operationnel",
