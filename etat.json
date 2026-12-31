@@ -1,8 +1,8 @@
 {
  "produit": "Zuri",
- "genere_le": "2026-12-31T07:03:22+01:00",
+ "genere_le": "2026-12-31T07:38:25+01:00",
  "etat_global": "degrade",
- "resume": "Compréhension de la demande : ralenti.",
+ "resume": "Compréhension de la demande : ralenti. Opérateur téléphonique est également perturbé, hors de notre contrôle.",
  "libelles": {
   "operationnel": "Opérationnel",
   "maintenance": "Maintenance",
@@ -166,8 +166,8 @@
    "cle": "operateur",
    "groupe": "tiers",
    "nom": "Opérateur téléphonique",
-   "etat": "operationnel",
-   "detail": "Tous leurs services fonctionnent",
+   "etat": "degrade",
+   "detail": "Une partie de leurs services est ralentie",
    "source": "status.twilio.com",
    "aide": "Le réseau qui achemine les appels et les SMS. Hors de notre contrôle."
   }
